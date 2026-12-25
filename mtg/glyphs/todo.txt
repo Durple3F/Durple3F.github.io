@@ -15,5 +15,3 @@ dice rolling
 "mode" noun
 pawprints
 spree
-
-mana types
